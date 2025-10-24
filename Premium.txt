@@ -2004,7 +2004,7 @@
 	local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
 	local Window = Fluent:CreateWindow({
 		Title = "GenGar [ Premium ]",
-		SubTitle = "  by maru.hub02",
+		SubTitle = "  by maru.hub02✅",
 		TabWidth = 160,
 		Theme = "Rainbow",
 		Acrylic = false,
@@ -2017,7 +2017,7 @@
 	screenGui.Parent = game.CoreGui
 
 	local toggleButton = Instance.new("ImageButton")
-	toggleButton.Size = UDim2.new(0, 50, 0, 50)
+	toggleButton.Size = UDim2.new(0, 53, 0, 53)
 	toggleButton.Position = UDim2.new(0.15, 0, 0.15, 0)
 	toggleButton.Image = "rbxassetid://95930992636281"
 	toggleButton.ScaleType = Enum.ScaleType.Fit
